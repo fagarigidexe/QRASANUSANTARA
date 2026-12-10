@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#f5f5f5"/>
+  <rect x="30" y="30" width="340" height="240" rx="20" ry="20" fill="#e0e0e0"/>
+  <path d="M100 120 L300 120 L300 180 L100 180 Z" fill="#d6d6d6"/>
+  <path d="M140 140 L180 140 L180 170 L140 170 Z" fill="#ffffff"/>
+  <path d="M220 140 L260 140 L260 170 L220 170 Z" fill="#ffffff"/>
+  <text x="200" y="260" text-anchor="middle" fill="#999" font-family="Arial, Helvetica, sans-serif" font-size="24">No Image</text>
+</svg>
